@@ -1,0 +1,27 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Logo SPYWARE</title>
+  <desc id="desc">Escudo tecnológico con candado digital e inicial S.</desc>
+  <defs>
+    <linearGradient id="shieldGradient" x1="28" y1="16" x2="132" y2="144" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4"/>
+      <stop offset="0.48" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="innerGlow" x1="44" y1="33" x2="116" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.0235 0 0 0 0 0.7137 0 0 0 0 0.8314 0 0 0 0.65 0"/>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+  </defs>
+  <path d="M80 10L128 29V70C128 104.5 108.2 132.5 80 148C51.8 132.5 32 104.5 32 70V29L80 10Z" fill="url(#shieldGradient)" filter="url(#glow)"/>
+  <path d="M80 23L116 37.2V70.5C116 96.6 101.8 119 80 132.8C58.2 119 44 96.6 44 70.5V37.2L80 23Z" fill="#0F172A" fill-opacity="0.72" stroke="url(#innerGlow)" stroke-width="2"/>
+  <path d="M60 72H100C103.866 72 107 75.134 107 79V104C107 107.866 103.866 111 100 111H60C56.134 111 53 107.866 53 104V79C53 75.134 56.134 72 60 72Z" fill="#07111F" stroke="#06B6D4" stroke-width="3"/>
+  <path d="M66 72V61C66 52.716 72.716 46 81 46C89.284 46 96 52.716 96 61V72" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M91 84C88.55 80.9 84.2 79 79.6 79C73.4 79 69 82.1 69 86.8C69 92 74.1 93.8 80.5 95.1C86.1 96.2 89.5 97.1 89.5 100.1C89.5 103 86.3 105 81.2 105C76 105 72.3 102.9 69.8 99.5" stroke="#06B6D4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80" cy="92" r="4" fill="#FFFFFF"/>
+  <path d="M29 57H13M147 57H131M37 119L24 132M123 119L136 132M80 8V0" stroke="#06B6D4" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+</svg>
